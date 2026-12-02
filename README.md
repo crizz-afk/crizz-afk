@@ -10,3 +10,18 @@
 ![](https://github-readme-stats.shion.dev/api?username=crizz-afk&theme=transparent&hide_border=false&include_all_commits=true&count_private=true)<br/>
 ![](https://streak-stats.demolab.com/?user=crizz-afk&theme=transparent&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=crizz-afk&theme=transparent&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+#
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/crizz-afk/crizz-afk/refs/heads/output/github-contribution-grid-snake.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/crizz-afk/crizz-afk/refs/heads/output/github-contribution-grid-snake.svg"
+  />
+  <img
+    alt="github contribution grid snake animation"
+    src="https://raw.githubusercontent.com/crizz-afk/crizz-afk/refs/heads/output/github-contribution-grid-snake.svg"
+  />
+</picture>
