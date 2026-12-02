@@ -1,6 +1,6 @@
 ## Hola, soy Cristopher👋
 
-# 💫 Sobre mi:
+# 💫 Sobre mí:
 🌱Actualmente estoy aprendiendo Desarrollo De Aplicaciones Web en la IES Luis Vives.
 
 
